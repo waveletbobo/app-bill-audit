@@ -1,0 +1,61 @@
+{
+  "apps": 8,
+  "current_monthly": "29.17",
+  "current_annualised": "350.04",
+  "unknown_price": [],
+  "free_model_but_priced": [],
+  "idle_monthly": "0",
+  "idle_annual": "0",
+  "idle_apps": [],
+  "idle_usage_not_annualised": [],
+  "idle_unknown": [],
+  "low_use_apps": [],
+  "low_use_usage_no_figure": [],
+  "low_use_other_payment_model": [],
+  "cliff_known_monthly": "343.36",
+  "cliff_known_annual": "4120.32",
+  "cliff_apps": [
+    "App-A (made-up)",
+    "App-B (made-up)",
+    "App-C (made-up)",
+    "App-D (made-up)",
+    "App-E (made-up)",
+    "App-F (made-up)",
+    "App-G (made-up)"
+  ],
+  "cliff_missing": [
+    "App-G (made-up)"
+  ],
+  "cliff_benchmark_apps": [
+    "App-G (made-up)"
+  ],
+  "cliff_missing_no_benchmark": [],
+  "cliff_excluded_free_model": [],
+  "cliff_target_zero": [],
+  "cliff_free10_unknown": [],
+  "cliff_unknown_current_price": [],
+  "cliff_benchmark_estimate_monthly": {
+    "n_missing": 1,
+    "per_app_monthly": {
+      "p25": "29.17",
+      "median": "45.83",
+      "p75": "78.86"
+    },
+    "same_percentile_scenario_totals_monthly": {
+      "p25": "29.17",
+      "median": "45.83",
+      "p75": "78.86"
+    }
+  },
+  "annual_switch_saving_annual": "58.34",
+  "annual_switch_apps": [
+    "App-H (made-up)"
+  ],
+  "annual_switch_excluded_payment_model": [],
+  "annual_switch_excluded_idle_unknown": [],
+  "annual_switch_excluded_billing": [],
+  "connect_apps": [
+    "App-C (made-up)",
+    "App-F (made-up)"
+  ]
+}

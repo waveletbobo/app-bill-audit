@@ -1,0 +1,5 @@
+app,monthly_price_now,free_up_to_10,monthly_price_at_target,actual_users,last_used_days_ago,billing,framework,spending_cap,payment_model
+App-A (made-up),99.00,,,,90,monthly,,no,
+App-B (made-up),29.99,,,,1,usage,,no,
+App-C (made-up),9.99,,,,2,usage,,yes,
+App-D (made-up),200.00,,,,1,monthly,,,

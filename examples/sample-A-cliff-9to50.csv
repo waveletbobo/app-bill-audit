@@ -1,0 +1,9 @@
+app,monthly_price_now,free_up_to_10,monthly_price_at_target,actual_users,last_used_days_ago,billing,framework,spending_cap,payment_model
+App-A (made-up),0,yes,18.67,7,2,monthly,Forge,,atlassian
+App-B (made-up),0,yes,29.17,9,1,monthly,Forge,,atlassian
+App-C (made-up),0,yes,45.83,6,3,monthly,Connect,,atlassian
+App-D (made-up),0,yes,45.83,8,1,monthly,Forge,,atlassian
+App-E (made-up),0,yes,78.86,5,4,monthly,Forge,,atlassian
+App-F (made-up),0,yes,125.00,4,6,monthly,Connect,,atlassian
+App-G (made-up),0,yes,,9,1,monthly,Forge,,atlassian
+App-H (made-up),29.17,no,,9,1,monthly,Forge,,atlassian

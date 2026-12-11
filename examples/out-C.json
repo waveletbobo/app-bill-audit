@@ -1,0 +1,19 @@
+{
+  "apps": 4,
+  "current_monthly": "338.98",
+  "current_annualised": "4067.76",
+  "unknown_price": [],
+  "free_model_but_priced": [],
+  "idle_monthly": "99.00",
+  "idle_annual": "1188.00",
+  "idle_apps": [
+    "App-A (made-up)"
+  ],
+  "idle_usage_not_annualised": [],
+  "idle_unknown": [],
+  "no_spending_cap": [
+    "App-B (made-up)"
+  ],
+  "usage_cap_unknown": [],
+  "billing_unknown_with_cap": []
+}

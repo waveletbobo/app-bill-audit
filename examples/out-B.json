@@ -1,0 +1,37 @@
+{
+  "apps": 8,
+  "current_monthly": "501.69",
+  "current_annualised": "6020.28",
+  "unknown_price": [
+    "App-H (made-up)"
+  ],
+  "free_model_but_priced": [],
+  "idle_monthly": "203.86",
+  "idle_annual": "2446.32",
+  "idle_apps": [
+    "App-A (made-up)",
+    "App-B (made-up)"
+  ],
+  "idle_usage_not_annualised": [],
+  "idle_unknown": [],
+  "low_use_apps": [
+    "App-C (made-up)"
+  ],
+  "low_use_usage_no_figure": [],
+  "low_use_other_payment_model": [],
+  "annual_switch_saving_annual": "466.66",
+  "annual_switch_apps": [
+    "App-C (made-up)",
+    "App-D (made-up)",
+    "App-E (made-up)"
+  ],
+  "annual_switch_excluded_payment_model": [
+    "App-F (made-up)"
+  ],
+  "annual_switch_excluded_idle_unknown": [],
+  "annual_switch_excluded_billing": [],
+  "connect_apps": [
+    "App-A (made-up)",
+    "App-E (made-up)"
+  ]
+}
